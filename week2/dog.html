@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta name="description" content="This is a website about planes.">
+        <meta name="author" content="Nirmal">
+        <meta name="keywords" content="planes, aviation, aircraft">
+
+
+        <title>Planes</title>
+
+        <style>
+            table,th,td {
+                border: 1px solid black;
+                border-collapse: collapse;
+            }
+
+            th,td{
+                padding: 10px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- This is a comment -->
+
+        <nav style="text-align: center;">   
+            <a href="#"><b>Home</b></a>
+            <a href="about.html">About</a>
+            <a>Contact</a>
+            <hr> <!-- horixontal rule-->
+        </nav>
+
+        <h1>Planes</h1>
+        
+        <!-- <h2>
+            Planes
+        </h2>
+        <h3>Planes</h3>
+        <h4>Planes</h4>  -->
+
+        <p>This website is about <b>planes</b></p>.
+
+        <p>
+           This is about planes. <br>    <!-- Br changes lines -->
+            <u>We can make new lines</u> <br><br> 
+            But this <i>will not change line</i> <br>
+        </p>
+
+        <!-- anchor tag  used to navigate  with href - hyperlink reference-->
+        <a href="https://google.com">Google</a> 
+
+        <h3>Plane types</h3>
+
+        <!-- Bullet point viua unordered list - ul and li tags -->
+        <ul> 
+            <li>Commercial</li>
+            <li>Military</li>
+            <li>Private</li>
+
+        </ul>
+
+        <h3>Plane types</h3>
+
+        <!-- Numbered list via ordered list - ol and li tags -->
+        <ol> 
+            <li>Commercial</li>
+            <li>Military</li>
+            <li>Private</li>
+
+        </ol>
+
+
+        <!-- Linking image from the web -->
+        <img src="https://www.guidedogs.org.uk/api/media/v3/assets/blt437ba089a41efe14/bltebdb7658d31cf031/68f77e00d1d5e9187e9b81d1/Golden_puppy_sitting.jpg" width="500" />
+
+        <!-- Linking downlaoded image -->
+        <img src="dog.jpeg" width="500" alt="Dog image"/>
+
+
+        <br><br>
+
+
+        <button onclick="alert('Hi there!')">Click me</button>
+
+        <p>This is ia. est</p>
+        <p>This is a new test</p>
+
+        <br><br>
+
+        <form method="POST" action="#url">
+            <label>Username</label>
+            <input type="text" id="username" name="username" required/>
+
+            <br><br>
+
+            <label>Email</label>
+            <input type="email" id="email" name="email" required/>
+
+            <br><br>
+
+            <label>Password</label>
+            <input type="password" id="password" name="password" required/>
+
+            <br><br>
+
+
+            <label>Gender</label>
+            <select id="gender" name="gender" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <br><br>
+
+            <label>Employment</label>
+            <label>EMployed</label><input type="radio" id="employed" name="employed" value="yes"/>
+            <label>Unemployed</label><input type="radio" id="employed" name="employed" value="no"/>
+            <br><br>
+
+            <input type="checkbox" id="subscribe" name="subscribe" value="yes"/> <label>Subscribe to newsletter</label>
+                
+            <br><br>
+            <input type="submit" value="Submit"/>
+        </form>
+
+    
+        <br><br>
+
+        <!-- td - table data
+        th - table header
+        tr - table row -->
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Plane Type</th>
+                    <th>Year</th>
+                    <th>Manufacturer</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Commercial</td>
+                    <td>2000</td>
+                    <td>Boeing</td>
+                </tr>
+
+                <tr>
+                    <td>Military</td>
+                    <td>2010</td>
+                    <td>Lockheed Martin</td>
+                </tr>
+
+                <tr>
+                    <td>Private</td>
+                    <td>2020</td>
+                    <td>Cessna</td>
+                </tr>
+
+            </tbody>
+        </table>
+        
+        <footer>
+            <p>Copyright DogMania &copy; 2024</p>
+        </footer>
+    </body>
+
+
+</html>
