@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic JS</title>
+
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+    <body>
+
+        <h1>Basic JS</h1>
+
+        <button onclick="clickme();">Click me</button>
+
+        <button id="myButton">Abcdefg</button>
+
+        <br>  <br>  <br>
+
+        <div class="box" id="myBox"></div>
+        
+
+
+        <script>
+            function clickme(){
+                alert("Hello, World!");
+            }   
+            
+            let myButton=document.getElementById("myButton"); //selecting the button element by its ID
+            //console.log(myButton); //logging the button element to the console
+            console.log(myButton.textContent); //logging the inner text of the button element to the console
+
+            myButton.innerHTML="New Text"; //changing the inner text of the button element
+
+
+            //Need: Element/object, event listener, trigger function
+            // box=document.getElementById("myBox"); //selecting the box element by its ID
+            let box=document.querySelector("#myBox"); //selecting the box element by its ID
+
+
+            box.addEventListener("mouseover", swapBlue);
+
+            function swapBlue(){
+                box.style.backgroundColor="blue"; //changing the background color of the box element to blue
+            }
+
+            box.addEventListener("mouseout", swapRed);
+
+            function swapRed(){
+                box.style.backgroundColor="red"; //changing the background color of the box element to red
+            }
+
+        
+
+
+
+
+        </script>
+    </body>
+</html>

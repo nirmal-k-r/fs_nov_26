@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Linking JS</title>
+
+    </head>
+    <body>
+
+        <button onclick="alert('Hello, World!')">Click me</button> <!-- Inline JS -->
+
+        <button onclick="add();">Add Numbers</button> <!-- Internal JS -->
+        
+
+
+
+        <script>
+            //Internal JS
+            function add(){
+                let num1=prompt("Enter first number: ");
+                let num2=prompt("Enter second number: ");
+
+                num1=parseInt(num1); //parseInt() converts string to integer
+                num2=parseInt(num2); //parseInt() converts string to integer
+
+                let sum=num1+num2;
+                alert("The sum is: "+sum);
+            }
+            
+        </script>
+
+        <script src="external.js" defer></script> <!-- External JS -->
+    </body>
+</html>
