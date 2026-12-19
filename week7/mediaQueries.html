@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+
+    <style>
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+        }
+
+        @media (min-width: 1500px) and (orientation: landscape) {
+            .box {
+                background-color: red;
+            }
+        }
+
+        @media (min-width: 1200px) and (max-width: 1499px) {
+            .box {
+                background-color: rgb(255, 166, 0);
+            }
+        }
+
+        @media (min-width: 1200px) and (max-width: 1499px) {
+            .box {
+                background-color: rgb(255, 166, 0);
+            }
+        }
+
+        @media (min-width: 992px) and (max-width: 1199px) {
+            .box {
+                background-color: rgb(255, 255, 0);
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 991px) {
+            .box {
+                background-color: rgb(0, 255, 0);
+            }
+        }
+
+        @media (max-width: 767px) {
+            .box {
+                background-color: rgb(0, 255, 255);
+            }
+        }
+
+    </style>
+</head>
+    <body>
+
+        <h1>Media Qeuries</h1>
+        <br><br>
+
+        <div class="box"></div>
+        
+    </body>
+</html>
